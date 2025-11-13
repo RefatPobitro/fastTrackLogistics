@@ -1,0 +1,14 @@
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\FastTrackLogistics\bin\Debug\net8.0\FastTrackLogistics.exe
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\FastTrackLogistics\bin\Debug\net8.0\FastTrackLogistics.deps.json
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\FastTrackLogistics\bin\Debug\net8.0\FastTrackLogistics.runtimeconfig.json
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\FastTrackLogistics\bin\Debug\net8.0\FastTrackLogistics.dll
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\FastTrackLogistics\bin\Debug\net8.0\FastTrackLogistics.pdb
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\FastTrackLogistics\obj\Debug\net8.0\FastTrackLogistics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\FastTrackLogistics\obj\Debug\net8.0\FastTrackLogistics.AssemblyInfoInputs.cache
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\FastTrackLogistics\obj\Debug\net8.0\FastTrackLogistics.AssemblyInfo.cs
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\FastTrackLogistics\obj\Debug\net8.0\FastTrackLogistics.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\FastTrackLogistics\obj\Debug\net8.0\FastTrackLogistics.dll
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\FastTrackLogistics\obj\Debug\net8.0\refint\FastTrackLogistics.dll
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\FastTrackLogistics\obj\Debug\net8.0\FastTrackLogistics.pdb
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\FastTrackLogistics\obj\Debug\net8.0\FastTrackLogistics.genruntimeconfig.cache
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\FastTrackLogistics\obj\Debug\net8.0\ref\FastTrackLogistics.dll
